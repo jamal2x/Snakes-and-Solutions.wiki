@@ -1,0 +1,17 @@
+Snakes and Solutions,
+In this game, you will embark a quest through three challenging levels: Beginner, Intermediate and Expert. Each level is packed with exciting maths problems that will test your knowledge and speed. You have 5 lives only! The game also has a multiplayer section where you can challenge your friends.
+
+As you progress, you will collect gold coins to customise your character and unlock cool power ups. You can use these coins to unlock unique skins, special abilities and more – all designed to make your adventure more exciting. You will also be under a timer.
+
+The design of our game is a standard Snakes and Ladders grid but with maths zones where players solve arithmetic solutions. Also there's a sum of all the gold coins you achieved on the top right corner and the amount of lives you have on the left. If a player answers it correctly they move up and win gold coins depending on difficulty , however if they get it wrong they lose a live and move down the grid.
+You can unlock special features such as customizing your character and appearance of grid / dice. This depends on the amount of gold coins you acquired
+
+What went well:
+We successfully created a working game that combined the fun of snakes and ladders with arithmetic learning, making math more engaging for children.
+We contributed our skills which resulted in a well-rounded final product.
+Challenges:
+Balancing coding, testing, and documentation within the timeline was challenging but rewarding in the end.
+We had to make sure that the design and mechanics was simple enough for independent play by younger children.
+
+
+
